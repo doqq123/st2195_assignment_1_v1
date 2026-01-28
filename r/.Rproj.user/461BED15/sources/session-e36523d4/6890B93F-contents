@@ -1,0 +1,8 @@
+# Assignment 1 – R Markdown
+
+This document prints integers from 1 to 10 using R.
+
+```{r}
+for (i in 1:10) {
+  print(i)
+}
